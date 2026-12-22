@@ -40,6 +40,8 @@ The Resume page has no skills area (D-124 removed the chips). Jax rejected seven
 
 ## Resume PDF (side task, 2026-10-24)
 
+2026-12-21: hiring review fixes applied to all four builds and the Resume page (ServiceNow leads with Oolong, Toyota claims match the study, TypeScript in skills). The public PDF still has the old copy until Jax approves the new build.
+
 Four resumes build from HTML in [`resume/`](../resume/) (D-110): main, ATS, Design Engineer and Design Engineer ATS. The public PDF is the main build and the only one the site links (decided 2026-10-25). Copies sit in `~/Desktop/resume/`. To revisit with Jax: more Design Engineer framing in the role bullets, the Toyota first bullet, whether the headline should change. Merge to `main` only when Jax says so.
 
 ## Open questions for Jax
