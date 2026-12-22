@@ -23,7 +23,7 @@ import styles from './Resume.module.css';
 const strengths = [
   {
     title: 'Design tokens at enterprise scale',
-    proof: 'Led token architecture and Figma-to-code automation for Toyota\u2019s PRIME design system. 40 product teams were adopting it across 10 web apps.',
+    proof: 'Led token architecture and Figma-to-code automation for Toyota\u2019s PRIME design system. 40 product teams were expected to adopt it across 10 web apps.',
     to: studyLinks.toyota,
     linkText: 'Toyota case study',
     palette: 'brand',

@@ -45,7 +45,7 @@ export const roles: ResumeRole[] = [
     studyName: 'Toyota',
   },
   {
-    title: 'Staff UI/UX Designer',
+    title: 'Staff UI/UX Engineer',
     company: 'ServiceNow',
     logo: 'servicenow',
     type: 'Contract',
@@ -53,7 +53,7 @@ export const roles: ResumeRole[] = [
     startDate: 'Feb 2024',
     endDate: 'Oct 2025',
     summary:
-      'Led design of an AI insights platform for qualitative research and launched a shared component library with accessibility built in.',
+      'Launched a shared component library in Oolong with accessibility built in, and redesigned an internal AI tool for coding survey responses.',
     studyHref: studyLinks.servicenow,
     studyName: 'ServiceNow',
   },
