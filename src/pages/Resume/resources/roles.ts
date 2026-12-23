@@ -28,7 +28,7 @@ export const roles: ResumeRole[] = [
     startDate: 'Sep 2026',
     endDate: 'Present',
     summary:
-      'Applying design tokens to the Nova eCommerce design system, in Figma and in code, and helping product designers move onto the new components.',
+      'Migrated Nova eCommerce design system components to a new token system, contributed to the tokens and supported engineers on component contracts.',
   },
   {
     title: 'Senior UX Engineer',
