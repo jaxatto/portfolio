@@ -23,13 +23,13 @@ import styles from './Resume.module.css';
 const strengths = [
   {
     title: 'Design tokens at enterprise scale',
-    proof: 'I built the token framework in TypeScript and a CLI that syncs it with Figma variables.',
+    proof: 'I built the token framework in TypeScript and a CLI that syncs it with Figma\u00a0variables.',
     to: studyLinks.toyota,
     linkText: 'Toyota case study',
     palette: 'brand',
   },
   {
-    title: 'Accessible, localized components',
+    title: 'Accessible, localized\u00a0components',
     proof: '20 components for Indeed\u2019s design system, documented with WCAG and right-to-left guidance.',
     to: studyLinks.indeed,
     linkText: 'Indeed case study',
@@ -91,12 +91,13 @@ const Resume: React.FC = () => (
     <section className={styles.section} aria-labelledby="looking-for">
       <h2 id="looking-for" className={clsx(typography.headingLg, styles.heading)}>What I’m looking for</h2>
       <p className={clsx(typography.bodyMd, styles.text)}>
-        I’m looking for a long-term role that combines product design and code. I do my best work on
-        hard problems at scale, where I can follow what I ship and see who it helps.
+        I’m open to short or long-term roles focused on product design or design systems. My
+        background is mostly B2B, so I’m at home with complex workflows and working closely with
+        technical teams.
       </p>
       <p className={clsx(typography.bodyMd, styles.text)}>
-        I want to grow with a team and help shape its culture. At Visa I stayed more than four years
-        and was promoted, and I want that kind of run again.
+        My ideal opportunity is a long-term, design-driven role where my code skills shape strong
+        design systems for multiple product teams.
       </p>
     </section>
 

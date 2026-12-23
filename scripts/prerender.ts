@@ -3,7 +3,7 @@
 // route's own title, description, canonical and social tags plus the CSS and chunk it needs. A visitor
 // and a crawler both get the finished page in the first response, and React attaches to it in the
 // browser. GitHub Pages serves dist/<route>/index.html at /<route> and dist/404.html for unknown paths.
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { meta as about } from '../src/pages/About/resources/meta';
@@ -127,6 +127,11 @@ async function main() {
     join(dist, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`,
   );
+
+  // TODO(jax): remove in February 2027. Direct links to the 2026 resume PDF were already shared.
+  const resumePdf = (year: number) =>
+    join(dist, `Jax-Engel_Staff-Product-Designer_Resume_${year}.pdf`);
+  copyFileSync(resumePdf(2027), resumePdf(2026));
 
   rmSync(ssrDir, { recursive: true, force: true });
   console.log(`Pre-rendered ${pages.length} routes, 404.html and sitemap.xml.`);

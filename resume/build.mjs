@@ -11,7 +11,11 @@ import { PDFArray, PDFDocument, PDFName, PDFRawStream, decodePDFRawStream } from
 const dir = dirname(fileURLToPath(import.meta.url));
 // Optional first argument names another source, e.g. `node build.mjs resume-v2` builds resume-v2.html to ..._v2.pdf.
 const name = process.argv[2] ?? 'resume';
-const out = join(dir, `Jax-Engel_Staff-Product-Designer_Resume_2026${name === 'resume' ? '' : name.replace(/^resume/, '')}.pdf`);
+// The Design Engineer builds (resume-de*) carry their own role in the file name and PDF title.
+const isDesignEngineer = name.startsWith('resume-de');
+const role = isDesignEngineer ? 'Design Engineer' : 'Staff Product Designer';
+const suffix = name.replace(isDesignEngineer ? /^resume-de/ : /^resume/, '');
+const out = join(dir, `Jax-Engel_${role.replaceAll(' ', '-')}_Resume_2027${suffix}.pdf`);
 
 const chrome = [
   process.env.CHROME_PATH,
@@ -52,10 +56,10 @@ const fixColors = (pdfDoc) => {
 // Chrome writes the title from <title> but leaves author empty, so set metadata here.
 const pdf = await PDFDocument.load(bytes);
 fixColors(pdf);
-pdf.setTitle('Jax Engel – Staff Product Designer – Resume 2026');
+pdf.setTitle(`Jax Engel – ${role} – Resume 2027`);
 pdf.setAuthor('Jax Engel');
 pdf.setSubject('Resume');
-pdf.setKeywords(['Staff Product Designer', 'Design Systems', 'Design Technologist']);
+pdf.setKeywords([role, 'Design Systems', 'Design Technologist']);
 pdf.setCreator('resume/build.mjs');
 pdf.setProducer('Headless Chrome');
 await writeFile(out, await pdf.save({ useObjectStreams: false }));
