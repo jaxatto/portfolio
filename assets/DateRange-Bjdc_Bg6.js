@@ -1,1 +1,0 @@
-import{j as s}from"./index-BOyByImn.js";const e=({startDate:r,endDate:n,className:a})=>s.jsxs("span",{className:a,children:[r,n&&n!==r&&s.jsxs(s.Fragment,{children:[s.jsx("span",{"aria-hidden":"true",children:" – "}),s.jsx("span",{className:"sr-only",children:" to "}),n]})]});export{e as D};
