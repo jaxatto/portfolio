@@ -28,7 +28,7 @@ export const roles: ResumeRole[] = [
     startDate: 'Sep 2026',
     endDate: 'Present',
     summary:
-      'Applying design tokens to the Nova eCommerce design system, in Figma and in code, and helping product designers move onto the new components.',
+      'Migrated Nova eCommerce design system components to a new token system, contributed to the tokens and supported engineers on component contracts.',
   },
   {
     title: 'Senior UX Engineer',
@@ -45,7 +45,7 @@ export const roles: ResumeRole[] = [
     studyName: 'Toyota',
   },
   {
-    title: 'Staff UI/UX Designer',
+    title: 'Staff UI/UX Engineer',
     company: 'ServiceNow',
     logo: 'servicenow',
     type: 'Contract',
@@ -53,7 +53,7 @@ export const roles: ResumeRole[] = [
     startDate: 'Feb 2024',
     endDate: 'Oct 2025',
     summary:
-      'Led design of an AI insights platform for qualitative research and launched a shared component library with accessibility built in.',
+      'Launched a shared component library in Oolong with accessibility built in, and redesigned an internal AI tool for coding survey responses.',
     studyHref: studyLinks.servicenow,
     studyName: 'ServiceNow',
   },

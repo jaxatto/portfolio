@@ -13,7 +13,7 @@ type DateRangeProps = {
 const DateRange: React.FC<DateRangeProps> = ({ startDate, endDate, className }) => (
   <span className={className}>
     {startDate}
-    {endDate && (
+    {endDate && endDate !== startDate && (
       <>
         <span aria-hidden="true">{' – '}</span>
         <span className="sr-only">{' to '}</span>

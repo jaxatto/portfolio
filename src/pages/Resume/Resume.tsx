@@ -23,7 +23,7 @@ import styles from './Resume.module.css';
 const strengths = [
   {
     title: 'Design tokens at enterprise scale',
-    proof: 'Led token architecture and Figma-to-code automation for Toyota\u2019s PRIME design system. 40 product teams were adopting it across 10 web apps.',
+    proof: 'I built the token framework in TypeScript and a CLI that syncs it with Figma variables.',
     to: studyLinks.toyota,
     linkText: 'Toyota case study',
     palette: 'brand',
@@ -60,9 +60,9 @@ const Resume: React.FC = () => (
         {roleLines.join(' ')}
       </h1>
       <p className={clsx(typography.bodyMd, styles.summary)}>
-        11 years of experience in design systems, enterprise tools and AI-assisted workflows. I work
-        across product design and front-end engineering. My systems reach 100+ designers at Indeed
-        and product teams across Toyota, and I build accessibility into every component I ship.
+        11+ years in design systems, enterprise tools and AI-assisted workflows. I work across product
+        design and front-end engineering. At ServiceNow, I launched a component library that cut
+        repetitive UI design by 60%, and I build accessibility into every component I ship.
       </p>
       <div className={styles.actions}>
         <Button href={contactInfo.resume.src} newTab icon="download" iconPosition="start" className={styles.action}>
@@ -91,13 +91,12 @@ const Resume: React.FC = () => (
     <section className={styles.section} aria-labelledby="looking-for">
       <h2 id="looking-for" className={clsx(typography.headingLg, styles.heading)}>What I’m looking for</h2>
       <p className={clsx(typography.bodyMd, styles.text)}>
-        I’m looking for a long-term role where I design and write code on the same team. I do my
-        best work on challenging problems at scale, where I can see the real impact of what I ship.
+        I’m looking for a long-term role that combines product design and code. I do my best work on
+        hard problems at scale, where I can follow what I ship and see who it helps.
       </p>
       <p className={clsx(typography.bodyMd, styles.text)}>
-        I stay when the work is engaging and the team is close. At Visa I stayed more than four
-        years and was promoted. Several of my recent roles ended with a contract, a budget or a
-        team. I want to settle into a company, contribute to its culture and grow with it.
+        I want to grow with a team and help shape its culture. At Visa I stayed more than four years
+        and was promoted, and I want that kind of run again.
       </p>
     </section>
 
