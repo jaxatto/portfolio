@@ -23,13 +23,13 @@ import styles from './Resume.module.css';
 const strengths = [
   {
     title: 'Design tokens at enterprise scale',
-    proof: 'I built the token framework in TypeScript and a CLI that syncs it with Figma variables.',
+    proof: 'I built the token framework in TypeScript and a CLI that syncs it with Figma\u00a0variables.',
     to: studyLinks.toyota,
     linkText: 'Toyota case study',
     palette: 'brand',
   },
   {
-    title: 'Accessible, localized components',
+    title: 'Accessible, localized\u00a0components',
     proof: '20 components for Indeed\u2019s design system, documented with WCAG and right-to-left guidance.',
     to: studyLinks.indeed,
     linkText: 'Indeed case study',
