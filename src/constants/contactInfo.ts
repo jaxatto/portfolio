@@ -10,6 +10,6 @@ export const contactInfo = {
     src: 'mailto:hello@jaxengeldesign.com',
   },
   resume: {
-    src: '/Jax-Engel_Staff-Product-Designer_Resume_2026.pdf',
+    src: '/Jax-Engel_Staff-Product-Designer_Resume_2027.pdf',
   },
 };

@@ -15,7 +15,7 @@ const name = process.argv[2] ?? 'resume';
 const isDesignEngineer = name.startsWith('resume-de');
 const role = isDesignEngineer ? 'Design Engineer' : 'Staff Product Designer';
 const suffix = name.replace(isDesignEngineer ? /^resume-de/ : /^resume/, '');
-const out = join(dir, `Jax-Engel_${role.replaceAll(' ', '-')}_Resume_2026${suffix}.pdf`);
+const out = join(dir, `Jax-Engel_${role.replaceAll(' ', '-')}_Resume_2027${suffix}.pdf`);
 
 const chrome = [
   process.env.CHROME_PATH,
@@ -56,7 +56,7 @@ const fixColors = (pdfDoc) => {
 // Chrome writes the title from <title> but leaves author empty, so set metadata here.
 const pdf = await PDFDocument.load(bytes);
 fixColors(pdf);
-pdf.setTitle(`Jax Engel – ${role} – Resume 2026`);
+pdf.setTitle(`Jax Engel – ${role} – Resume 2027`);
 pdf.setAuthor('Jax Engel');
 pdf.setSubject('Resume');
 pdf.setKeywords([role, 'Design Systems', 'Design Technologist']);
